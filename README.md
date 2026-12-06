@@ -43,7 +43,7 @@ For a strict numeric `--tensor-split 50,50`, a llama.cpp server build with the r
 ## What the existing notebook does
 
 1. Loads Kaggle credentials from Secrets without printing them.
-2. Clones this migration branch and imports the existing `scripts/strata_kaggle.py` helper.
+2. Clones this migration branch and imports the existing `scripts/ollama_kaggle.py` helper.
 3. Restores a private Ollama model store (`manifests/` and `blobs/`) after SHA-256 validation, or pulls the exact source tag.
 4. Installs the official Ollama runtime without replacing Kaggle's PyTorch/CUDA stack.
 5. Creates the 64K model alias and checks `/api/show` for `num_ctx 65536`.
